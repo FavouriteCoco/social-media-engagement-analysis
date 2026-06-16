@@ -18,7 +18,8 @@ This project analyzes social media engagement data to understand content perform
 ---
 
 ## 📈 Dashboard Preview
-(Add image here)
+![Social Media Cleaned Excel](socialmedia_clean.png)
+![Social Media Dashboard](socialmedia_visual.png)
 
 ---
 
